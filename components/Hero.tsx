@@ -14,9 +14,9 @@ function HeroArt() {
   return (
     <div className="relative mx-auto mt-8 h-[300px] w-full max-w-[520px] sm:h-[370px] lg:mt-0 lg:h-[430px]">
       <div className="pointer-events-none absolute right-[-6%] top-[-8%] h-[250px] w-[250px] rounded-full bg-brand-500/25 blur-[80px] sm:h-[340px] sm:w-[340px]" />
-      <div className="absolute right-[-3%] top-[7%] z-0 h-[160px] w-[160px] rounded-full bg-[radial-gradient(circle_at_34%_28%,#6BEB8A,#22A948_68%)] shadow-[0_0_90px_-8px_rgba(52,208,88,.75)] sm:h-[205px] sm:w-[205px] lg:h-[235px] lg:w-[235px]" />
+      <div className="absolute right-[-13%] top-[-5%] z-0 h-[128px] w-[128px] rounded-full bg-[radial-gradient(circle_at_34%_28%,#6BEB8A,#22A948_68%)] shadow-[0_0_90px_-8px_rgba(52,208,88,.75)] sm:h-[165px] sm:w-[165px] lg:h-[185px] lg:w-[185px]" />
 
-      <div className="absolute right-[0%] top-[25%] z-10 w-[55%] max-w-[285px] rotate-[14deg] animate-float-slow">
+      <div className="absolute right-[0%] top-[21%] z-10 w-[56%] max-w-[290px] rotate-[12deg] animate-float-slow drop-shadow-[0_30px_50px_rgba(0,0,0,0.6)]">
         <CreditCard variant="green" number="1602 0911 2019 2021" />
       </div>
 
@@ -68,17 +68,26 @@ export function Hero() {
               <span className="relative inline-block whitespace-nowrap">
                 <span className="relative z-10">Credit Card</span>
                 <svg
-                  className="pointer-events-none absolute -left-[10px] -top-[7px] z-0 h-[calc(100%+14px)] w-[calc(100%+20px)]"
+                  className="pointer-events-none absolute -left-[16px] -top-[15px] z-0 h-[calc(100%+30px)] w-[calc(100%+32px)]"
                   viewBox="0 0 300 80"
                   fill="none"
                   preserveAspectRatio="none"
                   aria-hidden
                 >
-                  <path
-                    d="M20 42C20 16 92 8 152 8c62 0 128 8 128 32s-62 32-126 32C88 72 20 66 20 42c0-18 40-28 96-30"
+                  <ellipse
+                    cx="160"
+                    cy="42"
+                    rx="152"
+                    ry="33"
                     stroke="white"
-                    strokeOpacity="0.85"
-                    strokeWidth="2.4"
+                    strokeOpacity="0.9"
+                    strokeWidth="2.6"
+                  />
+                  <path
+                    d="M296 46c-6 16-64 24-136 24S32 62 24 46"
+                    stroke="white"
+                    strokeOpacity="0.45"
+                    strokeWidth="2"
                     strokeLinecap="round"
                   />
                 </svg>
