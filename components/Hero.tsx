@@ -12,22 +12,23 @@ const AVATARS = [
 
 function HeroArt() {
   return (
-    <div className="relative mx-auto mt-8 h-[300px] w-full max-w-[520px] sm:h-[370px] lg:mt-0 lg:h-[430px]">
-      <div className="pointer-events-none absolute right-[-6%] top-[-8%] h-[250px] w-[250px] rounded-full bg-brand-500/25 blur-[80px] sm:h-[340px] sm:w-[340px]" />
-      <div className="absolute right-[-13%] top-[-5%] z-0 h-[128px] w-[128px] rounded-full bg-[radial-gradient(circle_at_34%_28%,#6BEB8A,#22A948_68%)] shadow-[0_0_90px_-8px_rgba(52,208,88,.75)] sm:h-[165px] sm:w-[165px] lg:h-[185px] lg:w-[185px]" />
+    <div className="relative mx-auto mt-8 w-full max-w-[520px] sm:mt-10 lg:mt-0">
+      <div className="pointer-events-none absolute -right-10 -top-16 h-[300px] w-[300px] rounded-full bg-brand-500/20 blur-[80px]" />
+      <div className="absolute right-0 top-[2%] h-[34%] w-[34%] rounded-full bg-[radial-gradient(circle_at_34%_28%,#6BEB8A,#22A948_68%)] shadow-[0_0_90px_-8px_rgba(52,208,88,.75)]" />
 
-      <div className="absolute right-[0%] top-[21%] z-10 w-[56%] max-w-[290px] rotate-[12deg] animate-float-slow drop-shadow-[0_30px_50px_rgba(0,0,0,0.6)]">
-        <CreditCard variant="green" number="1602 0911 2019 2021" />
+      <div className="relative grid grid-cols-[56%_44%] items-start">
+        <div className="col-start-1 row-start-1 z-20 mt-2 rotate-[-9deg] animate-float">
+          <CreditCard variant="dark" number="1602 0911 2019 2021" />
+        </div>
+        <div className="col-start-2 row-start-1 z-10 ml-[-14%] mt-16 rotate-[12deg] animate-float-slow drop-shadow-[0_30px_50px_rgba(0,0,0,0.6)]">
+          <CreditCard variant="green" number="1602 0911 2019 2021" />
+        </div>
       </div>
 
-      <div className="absolute left-0 top-[3%] z-20 w-[63%] max-w-[315px] rotate-[-9deg] animate-float">
-        <CreditCard variant="dark" number="1602 0911 2019 2021" />
-      </div>
-
-      <Sparkle className="absolute left-[50%] top-[-4%] z-30 h-4 w-4 text-brand-400 sm:h-5 sm:w-5" />
-      <Sparkle className="absolute left-[26%] top-[82%] h-3 w-3 text-brand-300/80" />
-      <PlusMark className="absolute right-[2%] top-[86%] h-3.5 w-3.5 text-brand-300/70" />
-      <PlusMark className="absolute left-[2%] top-[0%] h-3 w-3 text-white/30" />
+      <Sparkle className="absolute left-[48%] top-[-6%] z-30 h-4 w-4 text-brand-400 sm:h-5 sm:w-5" />
+      <Sparkle className="absolute left-[16%] top-[92%] h-3 w-3 text-brand-300/80" />
+      <PlusMark className="absolute right-[4%] top-[88%] h-3.5 w-3.5 text-brand-300/70" />
+      <PlusMark className="absolute left-[0%] top-[-2%] h-3 w-3 text-white/30" />
     </div>
   );
 }
@@ -68,7 +69,7 @@ export function Hero() {
               <span className="relative inline-block whitespace-nowrap">
                 <span className="relative z-10">Credit Card</span>
                 <svg
-                  className="pointer-events-none absolute -left-[16px] -top-[15px] z-0 h-[calc(100%+30px)] w-[calc(100%+32px)]"
+                  className="pointer-events-none absolute -left-[14px] -top-[10px] z-0 h-[calc(100%+20px)] w-[calc(100%+28px)]"
                   viewBox="0 0 300 80"
                   fill="none"
                   preserveAspectRatio="none"
